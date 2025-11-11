@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja de Roupas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Loja de Roupas</h1>
+  </header>
+
+  <main>
+    <section id="login">
+      <h2>Login</h2>
+      <input type="text" id="user" placeholder="Usuário">
+      <input type="password" id="pass" placeholder="Senha">
+      <button onclick="login()">Entrar</button>
+    </section>
+
+    <section id="loja" class="hidden">
+      <nav id="categorias"></nav>
+      <div id="produtos" class="grid"></div>
+
+      <aside id="carrinho-container">
+        <h3>Carrinho</h3>
+        <ul id="carrinho"></ul>
+        <button class="btn" onclick="finalizarCompra()">Finalizar Compra</button>
+        <button class="btn secundario" onclick="logout()">Sair</button>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Loja de Roupas - Site fictício</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
